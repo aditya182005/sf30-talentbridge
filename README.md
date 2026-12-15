@@ -6,3 +6,4 @@
   two client Accounts (Nimbus Software, Orbit Fintech).
 - **Day 2:** Built the Job Opening custom object with Client, Status and Min Experience fields, added three jobs and an Open Jobs list view. 
 - **Day 3:** Built Candidate and the Application junction object with two master-detail fields, and added an Applicant Count roll-up on Job Opening. 
+- **Day 4:** Added validation rules (no negative experience, no new applications on closed jobs) and a Meets Experience checkbox formula on Application. 
