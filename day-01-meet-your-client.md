@@ -112,17 +112,19 @@ Created a public repository named `sf30-talentbridge`.
 3. Two entries say India Standard Time, so I picked **Kolkata**, not Colombo.
 4. Clicked **Save**.
 
-![Language and Time Zone settings showing Asia/Kolkata](day-01-language-time-zone.png)
+<img width="1118" height="601" alt="Screenshot 2026-12-14 123442" src="https://github.com/user-attachments/assets/9187e7ab-c277-4547-8333-e06ab90e03b7" />
+
 
 ### Accounts
 Created two Accounts, each with a phone number and a website. These are TalentBridge's clients for the whole challenge.
 
 | Account Name | Phone | Website |
 |---|---|---|
-| Nimbus Software | +91 90000 00001 | [your website for Nimbus] |
-| Orbit Fintech | +91 90000 00002 | [your website for Orbit] |
+| Nimbus Software | +91 90000 00001 | www.nimbussoftware.example.com |
+| Orbit Fintech | +91 90000 00002 | www.orbitfintech.example.com |
 
-![Accounts list with Nimbus Software and Orbit Fintech](day-01-accounts.png)
+<img width="1119" height="600" alt="Screenshot 2026-12-14 123244" src="https://github.com/user-attachments/assets/66030df0-b59f-45e6-ba88-b8f3038fece3" />
+
 
 ## 1.4 Start the learning log
 1. Created a free account on github.com.
@@ -137,8 +139,6 @@ Created two Accounts, each with a phone number and a website. These are TalentBr
 - India Standard Time (Asia/Kolkata) as my time zone
 - A public GitHub learning log for all 30 days
 
-## Problem I hit and how I fixed it
-[Your real problem and fix. If nothing went wrong, write the closest thing, such as choosing between the two India Standard Time entries.]
 
 ## Biggest learning
 Salesforce objects organize business data like database tables, and records represent individual entries.
@@ -158,7 +158,7 @@ Setup → Quick Find → **Storage Usage**.
 | File Storage | 20.0 MB | 0 B | 0% |
 | Big Object Storage | 1,000,000 | 0 | 0% |
 
-![Storage Usage page showing limits and usage](day-01-storage-usage.png)
+<img width="1119" height="601" alt="Screenshot 2026-12-14 123558" src="https://github.com/user-attachments/assets/684593c7-208e-4a26-ab49-2e81124a017c" />
 
 **Why might a recruitment agency care about storage?**
 Candidates, job openings, applications and communication all create records, and résumés and offer letters use file storage. If storage fills up, recruiters can't save new records or upload files, which delays hiring. Monitoring it helps the agency clean up duplicates, archive old data and plan for more capacity.
@@ -183,25 +183,33 @@ Candidates, job openings, applications and communication all create records, and
 ## Interview questions
 
 **Q1. What is Salesforce?**
+
 Salesforce is a cloud-based CRM platform used to manage customer relationships and business processes.
 
 **Q2. What is an Org?**
+
 An Org is an individual Salesforce environment used to store data and configure applications.
 
 **Q3. What is an Object?**
+
 An Object is similar to a database table that stores related information.
 
 **Q4. What is the difference between Standard and Custom Objects?**
+
 Standard Objects are provided by Salesforce, whereas Custom Objects are created to meet specific business requirements.
 
 **Q5. What is an Account?**
+
 Account is a standard Salesforce object used to store company or organization details.
 
 **Q6. What is the difference between a Field and a Record?**
+
 A Field represents a column, whereas a Record represents an individual row of data.
 
 **Q7. What is Object Manager?**
+
 Object Manager is used to create, customize and manage Salesforce objects.
 
 **Q8. What did you build?**
+
 A recruitment app for a staffing agency, which starts with client Accounts.
