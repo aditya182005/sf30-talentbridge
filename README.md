@@ -9,5 +9,5 @@
 - **Day 4:** Added validation rules (no negative experience, no new applications on closed jobs) and a Meets Experience checkbox formula on Application. 
 - **Day 5:** Created a Hiring Manager user, made Application Stage read-only with field-level security, and built TB Hiring Manager and TB Recruiter permission sets. Tested both by logging in as the user.
 - **Day 6:** Built a record-triggered Flow (Interview Reminder) that creates a High-priority "Schedule interview" task due in 2 days when an Application moves to Interview. Tested it and used Debug on a record that didn't qualify.
-- - **Day 7:** Loaded candidates with Apex. A plain `insert` failed all-or-none because of my validation rule; fixed it with `Database.insert(list, false)`, logged the bad row and created applications for the good ones.
+- **Day 7:** Loaded candidates with Apex. A plain `insert` failed all-or-none because of my validation rule; fixed it with `Database.insert(list, false)`, logged the bad row and created applications for the good ones.
 
