@@ -16,8 +16,8 @@ A daily log of the **PermiesIntelli Salesforce 30-Day Challenge**. I'm building 
 | 7 | Import Day: Your First Apex | Apex insert, partial save with `Database.insert`, SaveResult | [Day 7](day-07-import-day-your-first-apex.md) |
 | 8 | Duplicate Candidates | Lists, Sets, Maps and finding duplicate emails | [Day 8](day-08-duplicate-candidates.md) |
 | 9 | Questions the Client Asks | SOQL: relationship queries, subqueries, aggregates, bind variables | [Day 9](day-09-questions-the-client-asks.md) |
-| 10 | The Client Sends the Sheet Again | Upsert with an external ID, bulk update, delete and undelete | [Day 10](day-10-client-sends-the-sheet-again.md) |
-| 11 | Hitting the Limits | Governor limits and bulkified code | [Day 11](day-11-hitting-the-limits.md) |
+| 10 | The Client Sends the Sheet Again | Upsert with an external ID, bulk update, delete and undelete | [Day&nbsp;10](day-10-client-sends-the-sheet-again.md) |
+| 11 | Hitting the Limits | Governor limits and bulkified code | [Day&nbsp;11](day-11-hitting-the-limits.md) |
 
 ## Tools used
 - Salesforce Developer Edition
