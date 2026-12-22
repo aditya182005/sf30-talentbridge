@@ -1,13 +1,26 @@
-# sf30-talentbridge
 
-30-day Salesforce challenge: building a recruitment app for TalentBridge, a staffing agency.
-## Learning log
-- **Day 1:** Set up my Developer Edition org, set the time zone to Asia/Kolkata and created
-  two client Accounts (Nimbus Software, Orbit Fintech).
-- **Day 2:** Built the Job Opening custom object with Client, Status and Min Experience fields, added three jobs and an Open Jobs list view. 
-- **Day 3:** Built Candidate and the Application junction object with two master-detail fields, and added an Applicant Count roll-up on Job Opening. 
-- **Day 4:** Added validation rules (no negative experience, no new applications on closed jobs) and a Meets Experience checkbox formula on Application. 
-- **Day 5:** Created a Hiring Manager user, made Application Stage read-only with field-level security, and built TB Hiring Manager and TB Recruiter permission sets. Tested both by logging in as the user.
-- **Day 6:** Built a record-triggered Flow (Interview Reminder) that creates a High-priority "Schedule interview" task due in 2 days when an Application moves to Interview. Tested it and used Debug on a record that didn't qualify.
-- **Day 7:** Loaded candidates with Apex. A plain `insert` failed all-or-none because of my validation rule; fixed it with `Database.insert(list, false)`, logged the bad row and created applications for the good ones.
+# TalentBridge: PermiesIntelli Salesforce 30-Day Challenge
 
+A daily log of the **PermiesIntelli Salesforce 30-Day Challenge**. I'm building **TalentBridge**, a recruitment app, in a Salesforce Developer Edition org. Each day has its own notes with concepts, step-by-step work, screenshots and interview questions.
+
+## Progress
+
+| Day | Title | What I learned | Notes |
+|---|---|---|---|
+| 1 | Meet Your Client | Developer Edition setup, Setup menu, Accounts | [Day 1](day-01-meet-your-client.md) |
+| 2 | Job Openings | Custom objects, fields, list views, label vs API name | [Day 2](day-02-job-openings.md) |
+| 3 | Candidates and Applications | Lookup relationships, junction object, Roll-Up Summary | [Day 3](day-03-candidates-and-applications.md) |
+| 4 | Rules That Protect Data | Validation rules, formula checkbox, `ISNEW()` | [Day 4](day-04-rules-that-protect-data.md) |
+| 5 | Recruiters and Hiring Managers | Profiles, permission sets, field-level security, Login Access Policies | [Day 5](day-05-recruiters-and-hiring-managers.md) |
+| 6 | Interview Reminders with Flow | Record-triggered Flow that creates a Task, Debug in rollback mode | [Day 6](day-06-interview-reminders-with-flow.md) |
+| 7 | Import Day: Your First Apex | Apex insert, partial save with `Database.insert`, SaveResult | [Day 7](day-07-import-day-your-first-apex.md) |
+| 8 | Duplicate Candidates | Lists, Sets, Maps and finding duplicate emails | [Day 8](day-08-duplicate-candidates.md) |
+| 9 | Questions the Client Asks | SOQL: relationship queries, subqueries, aggregates, bind variables | [Day 9](day-09-questions-the-client-asks.md) |
+| 10 | The Client Sends the Sheet Again | Upsert with an external ID, bulk update, delete and undelete | [Day 10](day-10-client-sends-the-sheet-again.md) |
+| 11 | Hitting the Limits | Governor limits and bulkified code | [Day 11](day-11-hitting-the-limits.md) |
+
+## Tools used
+- Salesforce Developer Edition
+- Apex and SOQL (Developer Console)
+- Flow Builder
+- GitHub for the daily log
