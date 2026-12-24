@@ -19,6 +19,7 @@ A daily log of the **PermiesIntelli Salesforce 30-Day Challenge**. I'm building 
 | 10 | The Client Sends the Sheet Again | Upsert with an external ID, bulk update, delete and undelete | [Day&nbsp;10](day-10-client-sends-the-sheet-again.md) |
 | 11 | Hitting the Limits | Governor limits and bulkified code | [Day&nbsp;11](day-11-hitting-the-limits.md) |
 | 12 | Your First Trigger | Trigger plus handler class: block duplicates, close filled jobs | [Day&nbsp;12](day-12-your-first-trigger.md) |
+| 13 | Prove It Works: Test Classes | Test classes, @TestSetup, assertions, 200-record bulk test, code coverage | [Day&nbsp;13](day-13-prove-it-works-test-classes.md) |
 ## Tools used
 - Salesforce Developer Edition
 - Apex and SOQL (Developer Console)
