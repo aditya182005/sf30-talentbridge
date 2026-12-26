@@ -21,6 +21,7 @@ A daily log of the **PermiesIntelli Salesforce 30-Day Challenge**. I'm building 
 | 12 | Your First Trigger | Trigger plus handler class: block duplicates, close filled jobs | [Day&nbsp;12](day-12-your-first-trigger.md) |
 | 13 | Prove It Works: Test Classes | Test classes, @TestSetup, assertions, 200-record bulk test, code coverage | [Day&nbsp;13](day-13-prove-it-works-test-classes.md) |
 | 14 | Break-Fix Lab: The Bulk Hire | Reproduce, root cause, fix and regression test for a bulk bug | [Day&nbsp;14](day-14-break-fix-lab-the-bulk-hire.md) |
+| 15 | Each Client Sees Only Its Own Jobs | Org-wide defaults, Apex managed sharing, with vs without sharing | [Day&nbsp;15](day-15-each-client-sees-only-its-own-jobs.md) |
 ## Tools used
 - Salesforce Developer Edition
 - Apex and SOQL (Developer Console)
