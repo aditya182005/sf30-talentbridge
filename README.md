@@ -25,6 +25,7 @@ A daily log of the **PermiesIntelli Salesforce 30-Day Challenge**. I'm building 
 | 16 | When Things Go Wrong | Custom exception, Logger class, error log object, try/catch | [Day&nbsp;16](day-16-when-things-go-wrong.md) |
 | 17 | Settings the Client Can Change | Custom Metadata, safe defaults, limit on active applications | [Day&nbsp;17](day-17-settings-the-client-can-change.md) |
 | 18 | Work in the Background | Queueable Apex, async jobs, Profile Score | [Day&nbsp;18](day-18-work-in-the-background.md) |
+| 19 | The Night Shift | Batch Apex, Scheduled Apex, cron, Is Stale flag | [Day&nbsp;19](day-19-the-night-shift.md) |
 ## Tools used
 - Salesforce Developer Edition
 - Apex and SOQL (Developer Console)
