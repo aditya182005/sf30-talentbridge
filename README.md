@@ -27,6 +27,7 @@ A daily log of the **PermiesIntelli Salesforce 30-Day Challenge**. I'm building 
 | 18 | Work in the Background | Queueable Apex, async jobs, Profile Score | [Day&nbsp;18](day-18-work-in-the-background.md) |
 | 19 | The Night Shift | Batch Apex, Scheduled Apex, cron, Is Stale flag | [Day&nbsp;19](day-19-the-night-shift.md) |
 | 20 | Talking to Other Systems | HTTP callouts, JSON, HttpCalloutMock, Remote Site Settings | [Day&nbsp;20](day-20-talking-to-other-systems.md) |
+| 21 | Break-Fix Lab: The Job That Never Ran | Apex Jobs, null-safe settings, batch failure logging | [Day&nbsp;21](day-21-break-fix-lab-the-job-that-never-ran.md) |
 ## Tools used
 - Salesforce Developer Edition
 - Apex and SOQL (Developer Console)
